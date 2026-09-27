@@ -1,6 +1,6 @@
 {
   "name": "splid",
-  "description": "Manage shared expenses in Splid groups. Check balances, list expenses, and add new expenses.",
+  "description": "Track shared expenses and balances in Splid groups.",
   "init": {
     "entrypoint": "init.sh",
     "async": false
