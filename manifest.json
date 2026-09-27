@@ -1,6 +1,7 @@
 {
   "name": "splid",
   "description": "Track shared expenses and balances in Splid groups.",
+  "summary": "Track shared expenses in Splid groups",
   "init": {
     "entrypoint": "init.sh",
     "async": false
