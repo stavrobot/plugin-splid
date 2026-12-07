@@ -1,7 +1,8 @@
 {
   "name": "add_expense",
-  "description": "Add a new expense to the Splid group. The payer and profiteers are specified by name.",
+  "description": "Add a new expense to the Splid group. The payer and profiteers are specified by name. The expense changes what every member of the group owes, so every call needs the owner's approval before it runs: a call that is waiting does not run and returns a message that tells you to wait for the approval.",
   "entrypoint": "run.js",
+  "approval": {},
   "parameters": {
     "title": {
       "type": "string",

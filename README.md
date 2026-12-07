@@ -23,3 +23,11 @@ Then configure the invite code for your Splid group:
 > Configure the splid plugin with the invite code `ABC DEF GHI`
 
 You can find your group's invite code in the Splid app under group settings.
+
+## Approvals
+
+On a Stavrobot version that supports tool approvals, `add_expense` and `add_payment` need your approval for every call, because either changes what the members of your group owe each other. When the agent calls either, nothing is added until you approve, and Stavrobot sends you an approval request. You can approve that one call, or allow the tool as a whole for 1 hour, for 1 day, or always. You can see and revoke approvals on the `/approvals` page of the web interface.
+
+`add_expense` and `add_payment` have separate approvals: allowing one does not allow the other. `get_balance`, `get_expenses` and `get_members` only read and need no approval.
+
+Older Stavrobot versions ignore this setting and add expenses and payments without asking.
